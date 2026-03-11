@@ -13,7 +13,7 @@ Current module version path: `modules/aws/ecr-repo/0.1.0`
 
 ```hcl
 module "ecr" {
-  source = "git::ssh://git@github.com/karoosoftware/terraform-modules.git//modules/aws/ecr-repo/0.1.0?ref=<commit-sha>"
+  source = "git::ssh://git@github.com:karoosoftware/terraform-ecr-repo-module.git?ref=<commit-sha>"
 
   name                 = "margana-${var.environment}"
   max_image_count      = 30
